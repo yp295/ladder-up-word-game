@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Ladder Up — climb from one word to another, one letter at a time. A word game in five rounds." />
+    <title>Ladder Up — a word-climbing game</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        overflow: hidden;
+        background: #2f2a26;
+      }
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      canvas {
+        display: block;
+        width: 100vw;
+        height: 100vh;
+        touch-action: none;
+      }
+      #status {
+        position: fixed;
+        left: -9999px;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="game" aria-label="Ladder Up, a word climbing game"></canvas>
+    <p id="status" aria-live="polite"></p>
+    <noscript><p>Ladder Up needs JavaScript to play.</p></noscript>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
